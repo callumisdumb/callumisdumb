@@ -1,10 +1,5 @@
-<h1 align="left">
-  <img src="https://raw.githubusercontent.com/callumisdumb/callumisdumb/main/head.svg" alt="hi" />
-  <img src="https://skillicons.dev/icons?i=js,nextjs,nodejs,css,cloudflare,angular,aws,linux,py,ts,stackoverflow,vscode,tailwind,mongodb,docker,windows,tensorflow,sentry&perline=20"></img>
-</h1>
+![hi there, i'm callum, full time tinkerer](https://raw.githubusercontent.com/callumisdumb/callumisdumb/main/head.svg)
 
-<img align="right" style="padding-bottom:12px;" src="https://lanyard-profile-readme.vercel.app/api/474169687287136256"></img>
+<!-- [🐈 maow](https://trueboykisser.com) -->
 
-full time tinkerer
-
-[🐈 maow](https://trueboykisser.com)
+<img src="https://raw.githubusercontent.com/callumisdumb/callumisdumb/main/stack.svg" alt="Stack. Languages: JavaScript, TypeScript, Python, CSS. Front end: Next.js, Angular, Tailwind CSS. Back end and data: Node.js, MongoDB, TensorFlow. Infrastructure: Docker, AWS, Cloudflare. Operating systems: Linux, Windows. Tools: VS Code, Sentry, Stack Overflow." /><a href="https://discord.com/users/474169687287136256"><img src="https://lanyard.cnrad.dev/api/474169687287136256?bg=2c2950&borderRadius=0px" alt="Discord presence" /></a>
